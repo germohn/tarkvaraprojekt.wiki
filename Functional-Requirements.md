@@ -1,8 +1,9 @@
 ### 1. Users should be able to see tabular view.
-    i. Users should be able to see following data in tabular view: name(string), logo(image), description(string), tags(list of strings), no of employees (integer), funding (monetary), stage (discrete value), year of founding (integer) to get all needed information about a startup.
+1.1. Users should be able to see following data in tabular view: name(string), logo(image), description(string), tags(list of strings), no of employees (integer), funding (monetary), stage (discrete value), year of founding (integer) to get all needed information about a startup.
 ### 2. Users should be able to see a card view
-   i. Users should be able to see startups logo (image), name (string), description (string), funding (monetary)  and “show more” (button) for additional info in new window to  get all needed information about a startup.
-   ii. User should be able to see selected company profile on funderbeam when “show more” is clicked.
+2.1. Users should be able to see startups logo (image), name (string), description (string), funding (monetary)  and “show more” (button) for additional info in new window to  get all needed information about a startup.   
+2.2. User should be able to see selected company profile on funderbeam when “show more” is clicked.   
+ 
 3. User should be able to sort both views by name (default: ascending) to find a startup by name conveniently or to see startups listed by alphabet
 4. Users should be able to search within startups (filtering) by name in both views to find specific startup (“magnifying glass” icon).
 5. User should be able to filter results in both views by tags to find the most suitable startup
