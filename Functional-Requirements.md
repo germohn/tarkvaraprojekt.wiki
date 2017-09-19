@@ -19,13 +19,13 @@
 15. Users should be able to see all startups in both views when “Show all” (button) is clicked (this button must not be seen in case, there is less than 10 results) [#13](https://github.com/urbanikm/tarkvaraprojekt/issues/13)
 16. User should not be able to see cards/rows with null values in the columns that he/she applied a filter. [#4](https://github.com/urbanikm/tarkvaraprojekt/issues/4) [#5](https://github.com/urbanikm/tarkvaraprojekt/issues/5) [#8](https://github.com/urbanikm/tarkvaraprojekt/issues/8)
 17. Users should see rows/cards with null values last when sorting by that column [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3) [#7](https://github.com/urbanikm/tarkvaraprojekt/issues/7) [#9](https://github.com/urbanikm/tarkvaraprojekt/issues/9) [#11](https://github.com/urbanikm/tarkvaraprojekt/issues/11) [#12](https://github.com/urbanikm/tarkvaraprojekt/issues/12)
-### 18. Users should be able to see the aggregated statistics view #15
-19. Users should be able to see average and total funding in aggregated statistic view to compare it to a specific startups funding #15
-20. Users should be able to see average and total number of employees in aggregated statistics view to compare it to a specific startups number of employees. #15
-21. Users should be able to see numbers of startups founded year-by-year to see pattern of founding startups #15
-22. Users should be able to see which tags are most popular among startups to get the overview of startups #15
-23. Users should be able to see the comparison of selected and total when any of the filters is applied. #15
-24. Users should be able to navigate between the views to see the data in preferred way #16
-25. Users should be able to distinguish which sorting or filtering options he/she has selected #3 #4 #5 #7 #8 #9 #11 #12
+### 18. Users should be able to see the aggregated statistics view [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+19. Users should be able to see average and total funding in aggregated statistic view to compare it to a specific startups funding [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+20. Users should be able to see average and total number of employees in aggregated statistics view to compare it to a specific startups number of employees. [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+21. Users should be able to see numbers of startups founded year-by-year to see pattern of founding startups [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+22. Users should be able to see which tags are most popular among startups to get the overview of startups [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+23. Users should be able to see the comparison of selected and total when any of the filters is applied. [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+24. Users should be able to navigate between the views to see the data in preferred way [#16](https://github.com/urbanikm/tarkvaraprojekt/issues/16)
+25. Users should be able to distinguish which sorting or filtering options he/she has selected [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3)[#4](https://github.com/urbanikm/tarkvaraprojekt/issues/4) [#5](https://github.com/urbanikm/tarkvaraprojekt/issues/5) [#7](https://github.com/urbanikm/tarkvaraprojekt/issues/7) [#8](https://github.com/urbanikm/tarkvaraprojekt/issues/8) [#19](https://github.com/urbanikm/tarkvaraprojekt/issues/19) [#11](https://github.com/urbanikm/tarkvaraprojekt/issues/11) [#12](https://github.com/urbanikm/tarkvaraprojekt/issues/12)
 
 
