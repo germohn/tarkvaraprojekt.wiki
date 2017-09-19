@@ -1,3 +1,4 @@
-1. [Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Functional-Requirements)
-2. [Non-Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Non-Functional-Requirements)
-3. Project Plan
+1. [Project Vision](https://github.com/urbanikm/tarkvaraprojekt/wiki/Project-Vision)
+2. [Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Functional-Requirements)
+3. [Non-Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Non-Functional-Requirements)
+4. Project Plan
