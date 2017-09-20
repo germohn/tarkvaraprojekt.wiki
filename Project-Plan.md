@@ -1,14 +1,14 @@
 ### Roles in project:
-project management - Madli Urbanik
-analysis - Harald Astok
-developing - everyone will take part, Germo Hünerson will begin and give advice/lead others
-testing - Helen Hendrikson
+project management - Madli Urbanik   
+analysis - Harald Astok   
+developing - everyone will take part, Germo Hünerson will begin and give advice/lead others   
+testing - Helen Hendrikson   
 All others will help/give advice etc, the names mentioned will be in charge
 
-Communication means:
+### Communication means:
 Main communication with the customer will take place through skype. We will have meetings in skype after every 2-4 weeks, depending on how often we need assistance and have some parts of the widget ready to show to the customer. Among ourselves we will use skype too, also arrange meetings when needed. 
 
-Work process.
+### Work process.
 * We sent the customer our functional and non-functional requirements. They made changes and corrected us, where needed, and we are happy with our final set of requirements.
 * We had a verbal agreement with our customer, that they accept our solution proposal
 * Since Madli is our project manager, she will take care that we are keeping up with everything and all that is needed gets done. We will together assign the tasks so that the workload would be even. Test will be written (Helen is the one in charge, but we will all take part) and code will be reviewed. We will all take part of verification and validation process. 
