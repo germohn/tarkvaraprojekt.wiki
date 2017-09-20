@@ -3,4 +3,4 @@ We had approximaltey 30-minute meeting with our client and during that we found 
 1. [Project Vision](https://github.com/urbanikm/tarkvaraprojekt/wiki/Project-Vision)
 2. [Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Functional-Requirements)
 3. [Non-Functional Requirements](https://github.com/urbanikm/tarkvaraprojekt/wiki/Non-Functional-Requirements)
-4. Project Plan
+4. [Project Plan](https://github.com/urbanikm/tarkvaraprojekt/wiki/Project-Plan)
