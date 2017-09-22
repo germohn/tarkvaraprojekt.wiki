@@ -4,7 +4,7 @@
 2.1. Users should be able to see startups logo (image), name (string), description (string), funding (monetary)  and “show more” (button) for additional info in new window to  get all needed information about a startup. [#2](https://github.com/urbanikm/tarkvaraprojekt/issues/2)   
 2.2. User should be able to see selected company profile on funderbeam when “show more” is clicked. [#2](https://github.com/urbanikm/tarkvaraprojekt/issues/2)   
  
-3. User should be able to sort both views by name (default: ascending) to find a startup by name conveniently or to see startups listed by alphabet [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3)
+3. User should be able to sort both views by name (default: ascending) to find a startup by name conveniently or to see startups listed by alphabet [#UC3](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc3---sorting-startups-by-the-name)
 4. Users should be able to search within startups (filtering) by name in both views to find specific startup (“magnifying glass” icon). [#4](https://github.com/urbanikm/tarkvaraprojekt/issues/4)
 5. User should be able to filter results in both views by tags to find the most suitable startup [#5](https://github.com/urbanikm/tarkvaraprojekt/issues/5)
 6. User should be able to see the tags ordered alphabeically. [#14](https://github.com/urbanikm/tarkvaraprojekt/issues/14)
