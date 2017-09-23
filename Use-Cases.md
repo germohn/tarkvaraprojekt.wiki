@@ -1,4 +1,4 @@
-## UC3.1 - Sorting startups by name 
+## UC3.1 - Sorting startups by name [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3)
 ### Preconditions
 * User is on the card or tabular view
 * User is able to see startups sorted by some other field
@@ -8,7 +8,7 @@ User
 1. User clicks on “Name”
 2. User is able to see the startups sorted by name in ascending order
 
-## UC3.2 - Sorting startups by name
+## UC3.2 - Sorting startups by name [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3)
 ### Preconditions
 * User is on the card or tabular view
 * User is able to see the startup sorted by name in ascending order.
