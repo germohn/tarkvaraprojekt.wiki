@@ -1,4 +1,4 @@
-## UC3.1 - Sorting startups by name
+## UC3.1 - Sorting startups by name #17
 ### Preconditions
 * User is on the card or tabular view
 * User is able to see startups sorted by some other field
