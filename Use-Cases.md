@@ -184,7 +184,7 @@ User
 2. User is able to see the comparison of overall total funding and total funding of the statups that match the selected filter
 3. User is able to see the comparison of overall average funding and average funding of the startups that match the filter
 
-## UC24 - Navigationg between the views [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+## UC24 - Navigationg between the views [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/16)
 ### Preconditions
 * User is on the table view
 ### Primary actor
