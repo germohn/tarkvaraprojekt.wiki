@@ -1,3 +1,19 @@
+## UC1 - Tabular view [#1](https://github.com/urbanikm/tarkvaraprojekt/issues/1)
+### Preconditions
+* User is on tabular view tab
+### Primary actor
+User
+### Main scenario
+1. User can see following for each startup: name(string), logo(image), description(string), tags(list of strings), no of employees (integer), funding (monetary), stage (discrete value), year of founding (integer)
+
+## UC2 - Card view [#2](https://github.com/urbanikm/tarkvaraprojekt/issues/2)
+### Preconditions
+* User is on card view tab
+### Primary actor
+User
+### Main scenario
+1. User can see following for each startup: logo (image), name (string), description (string), funding (monetary) and “Show more” (button)  
+
 ## UC3.1 - Sorting startups by name [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3)
 ### Preconditions
 * User is on the card or tabular view
@@ -43,6 +59,15 @@ User
 3. User is able to see the number of selected tags next to the “Tags” button.
 4. User is able to see statups filtered by the selected tags.
 5. User is able to see which filters she/he has applied
+
+## UC6 - tags ordering [#14](https://github.com/urbanikm/tarkvaraprojekt/issues/14)
+### Preconditions
+* User is on the card, tabular or aggregated statistics view.
+### Primary actor
+User
+### Main scenario
+1. User click on the "Tags" button
+2. User can see set of most popular tags ordered alphabetically
 
 ## UC7 - Clearing filter(s) when filtering by the tags [#6](https://github.com/urbanikm/tarkvaraprojekt/issues/6)
 ### Preconditions
@@ -103,6 +128,15 @@ User
 4. User is able to distinguish which stages he/she has chosen
 5. User is able to see the number of selected stages next to the “Stage” button.
 6. User can see the text “no results” 
+
+## UC10 - Stages sorting order [#9](https://github.com/urbanikm/tarkvaraprojekt/issues/9)
+### Preconditions
+* User is in one of the tabs provided
+### Primary actor
+User
+### Main scenario
+1. User clicks on "Stage" button.
+2. User can see the stages listed from the earliest stage to the latest stage
 
 ## UC11 - Clearing filter(s) when filtering by the stages [#10](https://github.com/urbanikm/tarkvaraprojekt/issues/10)
 ### Preconditions
@@ -165,7 +199,7 @@ User
 ## UC15 - Viewing all startups  [#13](https://github.com/urbanikm/tarkvaraprojekt/issues/13)
 ### Preconditions
 * User is on the card or tabular view
-* There user sees firts 10 rows/tabs of the result
+* There user sees first 10 rows/tabs of the result
 ### Primary actor
 User
 ### Main scenario
@@ -173,6 +207,18 @@ User
 2. User is able to see all the results 
 ### Alternative scenario
 1. User does not see the “Show all” button, because there are less than 10 or exactly 10 rows/tabs to show
+
+## UC18 - Aggregated statistics [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
+### Preconditions
+* User is on the table/card view
+### Primary actor
+User
+### Main scenario
+1. User navigates to the aggregated statistics view
+2. User can see the average and total funding
+3. User can see average and total number of employees
+4. User can see numbers of startups founded year-by-year
+5. USer can see which tags are most popular among startups
 
 ## UC23 - Viewing and comparing selected data [#15](https://github.com/urbanikm/tarkvaraprojekt/issues/15)
 ### Preconditions
