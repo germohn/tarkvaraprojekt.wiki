@@ -26,7 +26,7 @@
 21. Users should be able to see numbers of startups founded year-by-year to see pattern of founding startups [UC18](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc18---aggregated-statistics-15)
 22. Users should be able to see which tags are most popular among startups to get the overview of startups [UC18](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc18---aggregated-statistics-15)
 23. Users should be able to see the comparison of selected and total when any of the filters is applied. [UC23](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc23---viewing-and-comparing-selected-data-15)
-24. Users should be able to navigate between the views to see the data in preferred way  [UC24](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc24---navigationg-between-the-views-16)
+24. Users should be able to navigate between the views to see the data in preferred way  [UC24](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc24---navigationg-between-the-views-16) [#16](https://github.com/urbanikm/tarkvaraprojekt/issues/16)
 25. Users should be able to distinguish which sorting or filtering options he/she has selected [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3) [#4](https://github.com/urbanikm/tarkvaraprojekt/issues/4) [#5](https://github.com/urbanikm/tarkvaraprojekt/issues/5) [#7](https://github.com/urbanikm/tarkvaraprojekt/issues/7) [#8](https://github.com/urbanikm/tarkvaraprojekt/issues/8) [#19](https://github.com/urbanikm/tarkvaraprojekt/issues/19) [#11](https://github.com/urbanikm/tarkvaraprojekt/issues/11) [#12](https://github.com/urbanikm/tarkvaraprojekt/issues/12)
 
 
