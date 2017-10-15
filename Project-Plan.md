@@ -16,6 +16,11 @@ Main communication with the customer will take place through skype. We will have
 * When we have a part of the widget ready we will show it to our customer and let them test it and see if it fits their needs. In case there is something missing or not as assumed they will report it back to us and we will fix it. Since our project is embeddable widget, the final user could be anyone and there is not a certain group of people we could use to test the widget. 
 * The definition of a done on a task would be that all involved tests pass, we are happy with the solution and our customer also accepts it.
 
+### Scope
+* during 2nd iteration we delivered most of the tableview functionality
+* during 3rd iteration we will deliver most of the card view functionality
+* during 4th iteration we will deliver most of the aggregated statistics view functionality
+
 
 
 
