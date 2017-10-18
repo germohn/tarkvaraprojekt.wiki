@@ -1,0 +1,1 @@
+1. [2nd client meeting](https://github.com/germohn/tarkvaraprojekt/wiki/2nd-client-meeting-notes)
