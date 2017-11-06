@@ -238,3 +238,12 @@ User
 ### Main scenario
 1. User uses the tab changhing button to move to tab view.
 2. User now sees the table view
+
+## UC25 - distinguishing sorting and filtering [#3](https://github.com/urbanikm/tarkvaraprojekt/issues/3) [#4](https://github.com/urbanikm/tarkvaraprojekt/issues/4) [#5](https://github.com/urbanikm/tarkvaraprojekt/issues/5) [#7](https://github.com/urbanikm/tarkvaraprojekt/issues/7) [#8](https://github.com/urbanikm/tarkvaraprojekt/issues/8) [#19](https://github.com/urbanikm/tarkvaraprojekt/issues/19) [#11](https://github.com/urbanikm/tarkvaraprojekt/issues/11) [#12](https://github.com/urbanikm/tarkvaraprojekt/issues/12)
+### Preconditions
+* User is on the prefferred view
+### Primary actor
+User
+### Main scenario
+1. User applies filter
+2. User can see all the selected stages under selected stages section and all the selected tags under selected tags section
