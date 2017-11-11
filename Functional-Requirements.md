@@ -3,7 +3,7 @@
 1.2 User should be able to see selected company profile on funderbeam when he/she doubleclicks on that row.
 ### 2. Users should be able to see a card view [UC2](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc2---card-view-2) | [Mockup](https://github.com/germohn/tarkvaraprojekt/wiki/Mockups#card-view)
 2.1. Users should be able to see startups logo (image), name (string), description (string), funding (monetary)  and “Show more” (button) for additional info in new window to  get all needed information about a startup.    
-2.2. User should be able to see selected company profile on funderbeam when “Show more” is clicked.    
+2.2. User should be able to see selected company modal.    
  
 3. User should be able to sort both views by name (default: ascending) to find a startup by name conveniently or to see startups listed by alphabet [UC3.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc31---sorting-startups-by-name-3) [UC3.2](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc32---sorting-startups-by-name-3) 
 4. Users should be able to search within startups (filtering) by name in both views to find specific startup (“magnifying glass” icon). [UC4](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc4---filtering-startups-by-the-name-4)
