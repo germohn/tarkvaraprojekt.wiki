@@ -57,7 +57,7 @@ User
 1. User clicks on “Tags” button.
 2. User selects tag(s) that he/she wants the startups to be filtered by.
 3. User is able to see the number of selected tags next to the “Tags” button.
-4. User is able to see statups filtered by the selected tags.
+4. User is able to see statups filtered by the selected tags (those startups that doesn't have any tags are not shown).
 5. User is able to see which filters she/he has applied
 
 ## UC6 - tags ordering [#14](https://github.com/urbanikm/tarkvaraprojekt/issues/14)
@@ -97,7 +97,7 @@ User
 User
 ### Main scenario
 1. User clicks on “Funding”.
-2. User can see startups sortered by fundings in descending order
+2. User can see startups sortered by fundings in descending order (startups with no funding are shown last)
 
 ## UC8.2 - Sorting startups by amount of funding [#7](https://github.com/urbanikm/tarkvaraprojekt/issues/7)
 ### Preconditions
@@ -107,7 +107,7 @@ User
 User
 ### Main scenario
 1. User clicks on “Funding”.
-2. User can see startups sortered by fundings in ascending order
+2. User can see startups sortered by fundings in ascending order (startups with no funding are shown last)
 
 ## UC9.1 - Filtering results by combining stages tags [#8](https://github.com/urbanikm/tarkvaraprojekt/issues/8)
 ### Preconditions
@@ -120,7 +120,7 @@ User
 3. User selects one or more stage option
 4. User is able to distinguish which stages he/she has chosen
 5. User is able to see the number of selected stages next to the “Stage” button.
-6. User can see the startups filtered by the stages
+6. User can see the startups filtered by the stages (startups with no stage info are not shown)
 ### Alternative scenario
 1. User clicks on “Stage” button.
 2. User sees the list of stages
@@ -164,12 +164,12 @@ User
 User
 ### Main scenario
 1. User clicks on “Employees”.
-2. User is able to see the startups sorted by number of employees in descending order.
+2. User is able to see the startups sorted by number of employees in descending order (startups with no employees info are shown last)
 
 ## UC12.2 - Sorting startups’ by number of employees [#11](https://github.com/urbanikm/tarkvaraprojekt/issues/11)
 ### Preconditions
 * User is on the card or tabular view.
-* User is able to see the startup sorted by number of employees in descending order.
+* User is able to see the startup sorted by number of employees in descending order (startups with no employees info are shown last).
 ### Primary actor
 User
 ### Main scenario
@@ -184,7 +184,7 @@ User
 User
 ### Main scenario
 1. Users clicks on “Founding”.
-2. User is able to see the startups sorted by the year of foundation in descending order.
+2. User is able to see the startups sorted by the year of foundation in descending order (startups with no year of foundation are shown last).
 
 ## UC13.2 - Sorting startups’ by the year of foundation [#12](https://github.com/urbanikm/tarkvaraprojekt/issues/12)
 ### Preconditions
@@ -194,7 +194,7 @@ User
 User
 ### Main scenario
 1. Users clicks on “Founding”.
-2. User is able to see the startups sorted by the year of foundation in ascending order.
+2. User is able to see the startups sorted by the year of foundation in ascending order (startups with no year of foundation are shown last).
 
 ## UC15 - Viewing all startups  [#13](https://github.com/urbanikm/tarkvaraprojekt/issues/13)
 ### Preconditions
