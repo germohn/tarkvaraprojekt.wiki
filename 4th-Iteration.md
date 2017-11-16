@@ -1,0 +1,1 @@
+* [Client meeting](https://github.com/germohn/tarkvaraprojekt/wiki/3rd-client-meeting-notes)
