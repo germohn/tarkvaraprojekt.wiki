@@ -20,7 +20,7 @@ window horizontally.
 * UC 5 - As a team leader it is not possible to cancel the Decision when it is created.
 * Not possible to log out in proper way.
 
-Suggestions:
+## Suggestions
 
 * When creating a meeting and selecting a person from dropdown then the selected person still appears in the 
 dropdown. Mabye it would be better if it wouldn't.
