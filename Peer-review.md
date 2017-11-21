@@ -24,4 +24,4 @@ window horizontally.
 
 * When creating a meeting and selecting a person from dropdown then the selected person still appears in the 
 dropdown. Mabye it would be better if it wouldn't.
-* Mabye it is good to have an option to navigate with arrows in the dropdown.
+* Mabye it is good to have an option to navigate using arrows in the dropdowns.
