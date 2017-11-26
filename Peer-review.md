@@ -1,5 +1,7 @@
-# Code review
-
+# Code review 
+BE - Nicely structured code looks fine. I liked the comments for data models. The only constructive feedback I can give is that maybe tabulate the queries little better. Otherwise looks like typical spring code.
+FE - Would like to see little more structure to the components. Some subdirectories would be great. A lot of in file CSS, Maybe use Less when you already install it as a package. For me, it was weird to see statically typed js functions. Kind of defeats the purpose of dynamically/un-typed language in my opinion. Some of commented code has made it into the remote repository. Lot of console logs as well. And finally, I suggest converting the react.components which only contain render function into functional components for better performance and cleaner code.   
+   
 # Installation test
 * `./gradlew :core:bootRun` did not seem to work in Windows, `gradlew :core:bootRun` did.
 * We were not able to start the applications android version
