@@ -57,3 +57,4 @@ pass
 ### [UC25](https://github.com/germohn/tarkvaraprojekt/wiki/Use-Cases#uc25---distinguishing-sorting-and-filtering-3-4-5-7-8-19-11-12) 
 pass 
 
+Blank screen when testing with Internet Explorer
