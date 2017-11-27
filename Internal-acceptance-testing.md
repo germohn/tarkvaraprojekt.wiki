@@ -1,7 +1,7 @@
-Use cases:
-[UC1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc1---tabular-view-1) – pass
+### [UC1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc1---tabular-view-1) – pass
 
-[UC2](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc2---card-view-2) – pass (“Read more…” instead of “Show more”)
+### [UC2](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc2---card-view-2) 
+pass (“Read more…” instead of “Show more”)
 
 [UC3.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc31---sorting-startups-by-name-3) – pass (on Table view there is “Company” instead of “Name”)
 
