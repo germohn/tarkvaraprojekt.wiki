@@ -1,5 +1,5 @@
 # Installation test
-The team that review our project did not have any problems and seems that installation part is clear enough.
+The team that reviewed our project did not have any problems and seems that installation part is clear enough.
 
 # Acceptance Test
 > Pie charts in the "Aggregated Statistics" section should have titles and use multiple colors instead of just one. In the absence of titles it takes a lot longer for the user to understand what the graphs are about. Maybe use shades of blue in the charts representing all the data and shades of green in the charts representing filtered data (similarly to the polygon chart)? 
@@ -24,4 +24,43 @@ This may have to do with bad formulation of the functional requirement. What was
 
 # Code review
 
+> In SortAndFilterFunctions.js' filterCompanies function it would make more sense to check if a list is empty with .length == 0 (instead of tags.length <= 0 for example) and to check that a list is not empty with .length > 0 (instead of !(tags.length <= 0)). Also, you could use a simple else block in the end because you've checked all the possibilities.
 
+...
+
+> In CompanyCard.js why not use the joinList function you've defined when printing out a company's tags?
+
+...
+
+> In CompanyCard.js two "Close" buttons are displayed to the user (top-right and bottom-right).
+
+...
+
+> In CompanyCard.js maybe divide the rendering of some parts of the modal into separate functions (e.g. investors). It's quite long.
+
+...
+
+> In Logo.js you can avoid repetitive code by using id={props.view == 'cardView' ? "cardLogo" : "tableLogo"} instead of if-else.
+
+...
+
+
+> The getSubstring function in OtherFunctions.js is problematic. For example if the input of the string doesn't contain any spaces the whole input will be returned. Using input.indexOf(' ', limit * 0.9) in multiple places is also a bit odd. Why not use input.lastIndexOf(' ')?
+
+...
+
+> Move handler methods to the end of the class in HandlerBlock.js and bring functions related to rendering near the beginning. It'd make a better reading experience since it's a long file.
+
+...
+
+> handleTagSelect and handleStageSelect functions are basically doing the exact same thing in HandlerBlock.js. Maybe create a handleSelect function which takes an extra argument ("tag"/"stage")?
+
+...
+
+> Right now the search bar only allows a maximum of 10 characters (updateSearch function). This might bring problems with names that have the same beginning (when trying to filter out that one specific startup via search).
+
+...
+
+> Look over your use of the R.clone function. For example in Card.js line 19: let newLimit = R.clone(this.state.showCount) + 20;. There is no need for deep copying since showCount is a simple integer.
+
+...
