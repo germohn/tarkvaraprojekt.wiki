@@ -22,4 +22,6 @@ Now it is implemented
 
 This may have to do with bad formulation of the functional requirement. What was meant by that requirement, is that, there should be the possibility to compare filtered data and unfiltered data. Changes will be made in functional requirement formulation. 
 
+# Code review
+
 
