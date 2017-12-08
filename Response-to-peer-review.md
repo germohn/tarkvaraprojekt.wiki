@@ -30,37 +30,36 @@ To enhance the readability of the code, the changes were made.
 
 > In CompanyCard.js why not use the joinList function you've defined when printing out a company's tags?
 
-joinList does not join them using comma as a separator. Though, the joinlist function is quite unneccessary and will be removed.
+joinList does not join them using comma as a separator, it takes the list of founders(as objects) and then joins the names of the founders using "|". Though, the joinlist function name may be confusing and it will be changed to joinFoundersToList.
 
 > In CompanyCard.js two "Close" buttons are displayed to the user (top-right and bottom-right).
 
-...
+The bottom-right was removed.
 
 > In CompanyCard.js maybe divide the rendering of some parts of the modal into separate functions (e.g. investors). It's quite long.
 
-...
+Will be considered in the future.
 
 > In Logo.js you can avoid repetitive code by using id={props.view == 'cardView' ? "cardLogo" : "tableLogo"} instead of if-else.
 
-...
-
+Thanks for pointing out, changes were made.
 
 > The getSubstring function in OtherFunctions.js is problematic. For example if the input of the string doesn't contain any spaces the whole input will be returned. Using input.indexOf(' ', limit * 0.9) in multiple places is also a bit odd. Why not use input.lastIndexOf(' ')?
 
-...
+If there are no spaces, it should return the whole input. Some changes in the function were made to make it better understandable
 
 > Move handler methods to the end of the class in HandlerBlock.js and bring functions related to rendering near the beginning. It'd make a better reading experience since it's a long file.
 
-...
+Disagreed on that. Some reading about that: [https://github.com/airbnb/javascript/tree/master/react#ordering](https://github.com/airbnb/javascript/tree/master/react#ordering)
 
 > handleTagSelect and handleStageSelect functions are basically doing the exact same thing in HandlerBlock.js. Maybe create a handleSelect function which takes an extra argument ("tag"/"stage")?
 
-...
+Will be thought upon in the future.
 
 > Right now the search bar only allows a maximum of 10 characters (updateSearch function). This might bring problems with names that have the same beginning (when trying to filter out that one specific startup via search).
 
-...
+True, the limit was increased to 25, this should be enough.
 
 > Look over your use of the R.clone function. For example in Card.js line 19: let newLimit = R.clone(this.state.showCount) + 20;. There is no need for deep copying since showCount is a simple integer.
 
-...
+Thaks for pointing out, changes in some places were made.
