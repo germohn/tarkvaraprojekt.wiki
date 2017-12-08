@@ -26,11 +26,11 @@ This may have to do with bad formulation of the functional requirement. What was
 
 > In SortAndFilterFunctions.js' filterCompanies function it would make more sense to check if a list is empty with .length == 0 (instead of tags.length <= 0 for example) and to check that a list is not empty with .length > 0 (instead of !(tags.length <= 0)). Also, you could use a simple else block in the end because you've checked all the possibilities.
 
-...
+To enhance the readability of the code, the changes were made.
 
 > In CompanyCard.js why not use the joinList function you've defined when printing out a company's tags?
 
-...
+joinList does not join them using comma as a separator. Though, the joinlist function is quite unneccessary and will be removed.
 
 > In CompanyCard.js two "Close" buttons are displayed to the user (top-right and bottom-right).
 
