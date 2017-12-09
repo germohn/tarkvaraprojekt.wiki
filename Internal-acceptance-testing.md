@@ -49,9 +49,9 @@ Pass
 ### [UC15](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc15---viewing-all-startups--13) 
 Pass
 ### [UC18](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc18---aggregated-statistics-15) 
-Aggregated statistics
+fail - User can't see numbers of startups founded year-by-year
 ### [UC23](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc23---viewing-and-comparing-selected-data-15)
-Aggregated statistics
+Pass
 ### [UC24](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc24---navigationg-between-the-views-16)
 Pass
 ### [UC25](https://github.com/germohn/tarkvaraprojekt/wiki/Use-Cases#uc25---distinguishing-sorting-and-filtering-3-4-5-7-8-19-11-12) 
