@@ -5,8 +5,8 @@ Since we do not have any performance requirements (we only built the front-end o
 
 We monitored five end users. Each user got to use the application without external support. A team member was with each end user and made sure, that each part of the application was tested and here are some of the feedback which was given:
 
-* All end users said that when you open filters by tags and stages, it should collapse when you click on somewhere on the screen. At the moment the only way to collapse the window, is to click on the button.
-_This will definitely be considered in the future_
+* All end users said that when you open filters by tags and stages, it should collapse when you click on somewhere on the screen. At the moment the only way to collapse the window, is to click on the button.   
+- _This will definitely be considered in the future_
 * There should be more padding between search bar and view tabs.
 * In table view, when there isn’t a company picture, company description should still line up with all the other descriptions.
 * Also in table view you can’t copy the company description, it redirects you to Funderbeam link, one user suggested that it should redirect when you click on the company name or logo, but not when you click on the description.
