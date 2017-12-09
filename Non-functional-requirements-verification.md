@@ -18,5 +18,5 @@ Since we do not have any performance requirements, we are have monitor five end 
 
 •	When a pie chart had many parts, descriptions were on top of each other and it became hard to understand and read.
 
-•	In radar char (KAS SEE ON ÕIGE NIMETUS SELLELE?) the numbers colour should be different, because at the moment it 
+•	In radar chart (KAS SEE ON ÕIGE NIMETUS SELLELE?) the numbers colour should be different, because at the moment it 
 is difficult to read them.
