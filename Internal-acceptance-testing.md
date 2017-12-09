@@ -20,7 +20,7 @@ pass (no separate “Tags” button, no number of selected tags)
 pass (users sees all tags)
 
 ### [UC7](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc7---clearing-filters-when-filtering-by-the-tags-6) 
-kas distinguish whether he/she has deselected a filter – tähendab, et seal peaks olema kiri, mis seda ütleb? (No separate “Tags” button)
+pass (No separate “Tags” button)
 
 ### [UC8.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc81---sorting-startups-by-amount-of-funding-7)
 pass
@@ -29,7 +29,7 @@ pass
 pass
 
 ### [UC9.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc91---filtering-results-by-combining-stages-tags-8)
-sama mis UC7-ga. (No separate “Stage” button)
+pass (No separate “Stage” button)
 
 ### [UC10](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc10---stages-sorting-order-9)
 pass
