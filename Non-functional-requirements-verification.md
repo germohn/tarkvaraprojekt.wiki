@@ -16,4 +16,5 @@ We monitored five end users. Each user got to use the application without extern
 * When a pie chart had many parts, descriptions were on top of each other and it became hard to understand and read.
 * In radar chart the numbers colour should be different, because at the moment it is difficult to read them.
 
-We considered every argument, made some chanes and some will be made in the future
+We have considered every argument, made some changes and some will be made in the future
+Overall all users found the application informative and easily operated.
