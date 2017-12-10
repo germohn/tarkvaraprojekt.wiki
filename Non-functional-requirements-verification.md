@@ -9,7 +9,7 @@ We monitored five end users. Each user got to use the application without extern
 * There should be more padding between search bar and view tabs.
 * In table view, when there isn’t a company picture, company description should still line up with all the other descriptions.
 * Also in table view you can’t copy the company description, it redirects you to Funderbeam link, one user suggested that it should redirect when you click on the company name or logo, but not when you click on the description.
-* One user suggested that in tab view, company name should be aligned to the left.
+* One user suggested that in tabel view, company name should be aligned to the left.
 * Also companies should be able to sort by stages, like you can with funding. When you click on stages, it sorts the table from earliest stage to the latest and vice versa. 
 * In aggregated statistics, one user didn’t like that some phrases were in camel case, while others were all lower case.
 * Also some words were cut off in the graph.
