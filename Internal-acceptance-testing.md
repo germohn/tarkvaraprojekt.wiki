@@ -17,7 +17,7 @@ Pass (when there are no results to show there is “No more results to show…�
 Pass (no separate “Tags” button, no number of selected tags)
 
 ### [UC6](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc6---tags-ordering-14) 
-Pass (users sees all tags)
+Pass (user sees all tags)
 
 ### [UC7](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc7---clearing-filters-when-filtering-by-the-tags-6) 
 Pass (No separate “Tags” button)
@@ -35,7 +35,7 @@ Pass (No separate “Stage” button)
 Pass
 
 ### [UC11](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc11---clearing-filters-when-filtering-by-the-stages-10)
-pass
+Pass
 
 ### [UC12.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc121---sorting-startups-by-number-of-employees-11)
 Pass
