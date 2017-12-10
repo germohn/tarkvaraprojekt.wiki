@@ -35,7 +35,7 @@ Pass (No separate “Stage” button)
 Pass
 
 ### [UC11](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc11---clearing-filters-when-filtering-by-the-stages-10)
-fail – When you choose only stages to filter, it doesn’t show „Clear filters“ button (Alternative scenario - Pass)
+pass
 
 ### [UC12.1](https://github.com/urbanikm/tarkvaraprojekt/wiki/Use-Cases#uc121---sorting-startups-by-number-of-employees-11)
 Pass
