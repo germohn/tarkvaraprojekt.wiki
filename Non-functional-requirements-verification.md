@@ -21,4 +21,5 @@ Overall all users found the application informative and easily operated.
 
 # 2nd requirement
 > Widget should be usable in latest versions of most popular browsers..
+
 Application works with all the latest versions of the most popular browsers (Mozilla, Chrome, Opera), but doesn't work with Internet Explorer.
