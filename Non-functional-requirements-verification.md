@@ -18,3 +18,4 @@ We monitored five end users. Each user got to use the application without extern
 
 We have considered every argument, made some changes and some will be made in the future
 Overall all users found the application informative and easily operated.
+Application works with all the most popular browsers (Mozilla, Chrome, Opera), but doesn't work with Internet Explorer.
